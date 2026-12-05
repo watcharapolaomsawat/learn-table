@@ -1,0 +1,15 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Sensitive credentials (NEVER commit PATs)
+github.md
+.env
+.env.*
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
